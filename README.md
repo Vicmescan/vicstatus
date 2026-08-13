@@ -1,41 +1,41 @@
 # VicStatus
 
-App de Expo / React Native que muestra en tiempo real todos los sensores del móvil, con estética de terminal (verde sobre negro).
+Expo / React Native app that shows all of the phone's sensors in real time, with a terminal-style look (green on black).
 
-## Pantallas
+## Screens
 
-**Brújula** — rumbo en vivo a partir del magnetómetro.
+**Compass** — live heading from the magnetometer.
 
-**Sensores** — panel con lectura en directo de:
-- Acelerómetro
-- Giroscopio
-- Magnetómetro (valores crudos)
-- Orientación del dispositivo
-- Luz ambiental
-- Podómetro
-- GPS (latitud, longitud, altitud, velocidad, rumbo)
-- Batería (nivel y estado de carga)
+**Sensors** — live readout panel for:
+- Accelerometer
+- Gyroscope
+- Magnetometer (raw values)
+- Device orientation
+- Ambient light
+- Pedometer
+- GPS (latitude, longitude, altitude, speed, heading)
+- Battery (level and charging state)
 
-Cada sensor se marca como disponible/no disponible según el hardware del dispositivo.
+Each sensor is flagged as available/unavailable depending on the device's hardware.
 
 ## Stack
 
 - Expo SDK 52 / React Native 0.76
-- Expo Router (navegación por pestañas) + TypeScript
+- Expo Router (tab navigation) + TypeScript
 - `expo-sensors`, `expo-location`, `expo-battery`
 
-## Desarrollo
+## Development
 
 ```bash
 npm install
 npm start
 ```
 
-Escanea el QR con Expo Go (SDK 52) o usa `npm run android` / `npm run ios`.
+Scan the QR with Expo Go (SDK 52) or use `npm run android` / `npm run ios`.
 
 ## Build
 
 ```bash
-npx eas-cli build --platform android --profile preview   # APK instalable directo
+npx eas-cli build --platform android --profile preview   # directly installable APK
 npx eas-cli build --platform android --profile production
 ```
